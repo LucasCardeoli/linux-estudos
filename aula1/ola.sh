@@ -1,5 +1,5 @@
 #!/bin/bash
-echo "Usuários: $(whoami)"
+echo "Usuário: $(whoami)"
 echo "Data : $(date)"
 echo "Espaço em disco:"
 df -h /
